@@ -11,3 +11,7 @@ Welcome to Arun GMR's Snowflake wiki!
 > 2. Scalability.
 > 3. Cost Effective - Billed based on usage.
 
+
+Credits:
+[Oracle_vs_SF](https://www.analytics.today/blog/oracle-vs-snowflake)
+
